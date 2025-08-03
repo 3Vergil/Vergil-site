@@ -1,0 +1,310 @@
+nav{
+    animation-name: Upside1;
+    animation-duration:2s ;
+}
+@keyframes Upside1{
+    from{transform:translateY(-200px)}
+    20%{opacity: 0}
+}
+
+.navbar ul{
+    list-style: none;
+    background-image: linear-gradient(140deg, rgba(11, 35, 110, 0.563), rgba(8, 3, 26, 0.355));
+    background-repeat: no-repeat;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    position: relative;
+    border-radius:5px ;
+    
+}
+.navbar a{
+    text-decoration: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    display: block;
+    color:aqua
+
+}
+.navbar a:hover{        
+    font-size: 17px;     
+ 
+    color: rgb(14, 135, 196); 
+    text-shadow:0px 0px 15px rgb(0, 255, 255) ;
+    background-color: rgb(14, 14, 65);
+    border-radius: 5px;
+}
+
+.navbar a:active{
+    font-size: 15px;
+}
+.navbar li{
+    float: left;
+}
+
+#meny{
+    height: 35px;
+    float: right;
+}
+
+.menu img{
+    cursor: pointer;
+    
+}
+.menu .setting{
+    background-image: linear-gradient(140deg, rgba(32, 10, 132, 0.63), rgba(17, 7, 52, 0.422));
+    background-repeat: no-repeat;
+    position: absolute;
+    display: none;
+    float: right;
+    margin-top: -5px;
+    margin-left: 1390px;
+    min-height: 40px;
+    min-width: 40px;
+    height: 20px;
+
+    padding: 10px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: rgba(0, 255, 255, 0.545);
+    display: block;
+    font-size: large;
+  
+     
+}
+
+.menu:hover .setting{
+
+    height: 20px;
+    display: block;
+
+}
+.menu a:hover{
+    background-color: rgb(67, 67, 231);
+}
+
+#Title{
+    text-align: center;
+    background-image: linear-gradient(rgb(26, 60, 119), rgb(20, 32, 195));
+    background-clip: text;
+    color: transparent;
+    position: relative;
+    top: 35px;
+    left: 15px;
+    font-size: 50px;
+    margin: 0px;
+    animation-name: Glow;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+@keyframes Glow{
+    50%{text-shadow: 0px 0px 20px rgba(0, 204, 255, 0.751)}
+}
+header{
+
+    background-image: url(image/dmc_icon.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 250px;
+    height:125px ;
+    animation-name: Upside ;
+    animation-duration: 2s;
+    opacity: 1;
+}
+
+@keyframes Upside{
+    from{transform:translateY(-140px)}
+    0%{opacity: 0}
+    20%{opacity: 0;}
+}
+
+
+aside{
+    width: 100%;
+    height: 100%;
+    float: left;
+    margin-top: 20px;
+    animation-name: Leftside;
+    animation-duration: 2.5s;
+   
+}
+section{
+    width: 100%;
+    height: 100%;
+    float: left;
+    margin-top: 35px;
+    animation-name: Leftside;
+    animation-duration: 2.5s;
+   
+}
+article{
+    width: 100%;
+    float: left;
+    animation-name: Leftside;
+    animation-duration: 2.5s;
+}
+
+body{
+    background-image: linear-gradient(180deg, rgb(10, 11, 78), rgb(11, 11, 11));
+    background-repeat: no-repeat;
+
+}
+
+
+#manga{
+    background-image: linear-gradient( rgb(52, 80, 203), rgb(15, 6, 85));
+    border-radius: 5px;
+}
+
+.pag{
+    text-align: center;
+    position: relative;
+    top: 10px;  
+   }
+.pag a{
+    text-decoration: none;
+    background-color: rgba(29, 49, 122, 0.515);
+    color: rgb(0, 94, 255);
+    padding: 10px 20px;
+   
+}
+
+.pag a:hover{
+    background-image: linear-gradient(135deg, rgb(23, 23, 162), rgb(30, 29, 29));
+    background-repeat: no-repeat;
+    font-size: 17px;
+    color:aqua;
+    animation-name: Upsidemini ;
+    animation-duration: 2s;
+}
+
+.pag a:active{
+    font-size: 14px;
+    background-image: linear-gradient(140deg, rgb(43, 43, 221), rgb(40, 39, 39));
+}
+@keyframes Upsidemini{
+    100%{transform: scale(1.1,1.1) translateY(5px);}
+   
+}
+.active{
+    background-image: linear-gradient(140deg, rgb(53, 53, 246), rgb(70, 66, 66));
+    color: aqua;
+}
+
+#M_title{
+    width: 300px; ;
+    display: block;  
+    position: relative;
+    top: -100px;
+    left: 850px;
+    border: 3px solid rgba(28, 113, 199, 0.63);
+    animation-name: Downside;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    transition: 0.5s;
+}
+@keyframes Downside{
+    from{transform:translateY(150px)}
+    1%{opacity: 0}
+}
+
+#M_title:hover{
+    border-color:rgb(1, 158, 255) ;
+    transform: scale(1.1, 1.1)  translateY(-25px);
+    box-shadow: 0 0 30px rgba(3, 99, 255, 0.5);
+    transition: 0.5s;
+
+}
+
+@keyframes fade{
+    50%{transform: scale(1.2,1.2) translateY(-27px);}
+    50%{box-shadow: 0px 0px 50px rgb(5, 201, 250);}
+   
+
+}
+.pages{   
+    display: inline-block;
+    position: relative;
+    left: 20px;
+    flex-wrap: wrap-reverse;
+    width: 150px;
+    border: 3px solid rgba(28, 113, 199, 0.63);
+    margin-top: 10px;
+    transition: 0.5s;
+}
+.pages .discription{
+    text-align: center;
+    color: rgb(12, 177, 177);
+}
+.pages:hover{
+    border-color: rgba(7, 178, 252, 0.805);
+    transform: scale(1.1, 1.1)  translateY(-25px);
+    box-shadow: 0 0 30px rgba(3, 99, 255, 0.5);
+    animation-name: fade;
+    animation-duration: 2s;
+
+}
+.pages:hover .discription{
+    text-align: center;
+    color: rgb(72, 242, 242);
+}
+
+.pages img{
+    width: 100%;
+}
+
+#h1 {
+    text-align: center;
+    position: relative;
+    top: 50px;
+    font-size: 50px;
+    margin: 0px;
+    background-image: linear-gradient(rgb(0, 213, 255), rgb(15, 100, 212));
+    background-clip: text;
+    color: transparent;
+    animation-name: Rightside;
+    animation-duration: 2s;
+    text-shadow: 0px 0px 10px rgb(0, 213, 255);
+}
+#h2 {
+    text-align: center;
+    position: relative;
+    top: -30px;
+    font-size: 50px;
+    margin: 0px;
+    background-image: linear-gradient(rgb(0, 213, 255), rgb(15, 100, 212));
+    background-clip: text;
+    color: transparent;
+    animation-name: Rightside;
+    animation-duration: 2s;
+}
+#p{
+    text-shadow: 0px 0px 10px rgb(0, 213, 255);
+    width: 500px;
+    text-align: left;
+    font-size: 23px;
+   position: relative;
+    top: 200px;
+    left: 300px;
+    animation-name: Leftside;
+    animation-duration: 2s;
+    background-image: linear-gradient(rgb(0, 213, 255), rgb(15, 100, 212));
+    background-clip: text;
+    color: transparent;
+}
+@keyframes Rightside{
+    from{transform:translateX(200px)}
+    1%{opacity: 0}
+}
+@keyframes Leftside{
+    from{transform:translateX(-150px)}
+    1%{opacity: 0}
+}
+.gradient{
+    background-image: linear-gradient(rgb(0, 213, 255), rgb(15, 100, 212));
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0px 0px 10px rgb(0, 213, 255);
+}

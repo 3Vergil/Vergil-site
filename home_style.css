@@ -1,0 +1,337 @@
+
+#img{
+    height: 300px;
+    float: left;
+    border: 3px solid rgb(20, 18, 153);
+    margin: 5px;
+    box-shadow: 0px 0px 10px aqua;
+    transition: 0.5s;
+    animation-name: LeftSide;
+    animation-duration: 3s;
+}
+#img:hover{
+    transform: scale(1.1,1.1) translateY(5px);
+    transition: 0.5s;
+    box-shadow: 0px 0px 20px aqua;
+}
+@keyframes LeftSide{
+    from{transform: translateX(-200px);}
+    5%{opacity: 0;}
+}
+#par{
+    margin-left: 10px;
+    font-size: 20px;
+
+    animation-name: RightSide;
+    animation-duration: 3s;
+    text-shadow: 0px 0px 10px rgb(0, 213, 255);
+}
+@keyframes RightSide{
+    from{transform: translateX(200px);}
+    5%{opacity: 0;}
+}
+
+body{
+    background-image: linear-gradient(180deg, rgb(10, 11, 78), rgb(12, 11, 11));
+    background-repeat: no-repeat;
+}
+
+@keyframes Hor{
+    from{transform: translate(50px,-100px);}
+    0%{opacity: 0;}
+}
+#hr{
+    width: 500px;
+    border-bottom:  3px ridge rgb(13, 143, 173);
+    box-shadow: 0px 0px 10px aqua;
+    border-radius: 50px;
+    position: relative;
+    top:-40px;
+    left:20px;
+
+}
+#div{
+    font-size: 50px; 
+    margin-left: 500px;
+    width: 500px;   
+    animation-name: Hor;
+    animation-duration: 3s;
+    background-image: linear-gradient(rgb(0, 213, 255), rgb(15, 100, 212));
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0px 0px 10px rgb(0, 213, 255);
+}
+#par2{
+    animation-name: LeftSide;
+    animation-duration: 3s;
+    text-shadow: 0px 0px 10px rgb(0, 213, 255);
+    font-size: 18px;
+}
+
+#par3{
+    animation-name: RightSide;
+    animation-duration: 3s;
+    background-image: linear-gradient(rgb(0, 213, 255), rgb(15, 100, 212));
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0px 0px 10px rgb(0, 213, 255);
+    font-size: 18px;
+}
+
+#img2{
+    height: 200px;
+    float: right;
+    border: 5px solid rgb(28, 26, 122);
+    margin: 5px;
+    transition: 0.5s;
+    box-shadow: 0px 0px 10px aqua;
+    animation-name: RightSide;
+    animation-duration: 3s;
+    
+}
+#img2:hover{
+    transform: scale(1.1,1.1) translateY(5px);
+    transition: 0.5s;
+    box-shadow: 0px 0px 10px aqua;
+}
+#img3{
+    height: 300px;
+    float: left;
+    display: inline;
+    border: 5px solid rgb(28, 26, 122);
+    margin-right: 15px;
+    margin-bottom: 15px;
+    transition: 0.5s;
+    box-shadow: 0px 0px 10px aqua;
+    animation-name: LeftSide;
+    animation-duration: 3s;
+}
+#img3:hover{
+    transform: scale(1.1,1.1) translateY(5px);
+    transition: 0.5s;
+    box-shadow: 0px 0px 20px aqua;
+}
+header{
+    background-image: url(image/dmc_icon.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 400px;
+    animation-name: Upside;
+    animation-duration: 2s;
+}
+@keyframes Upside{
+    from{transform:translateY(-100px)}
+    0%{opacity: 0}
+    20%{opacity: 0;}
+}
+
+.lin{
+    color: aqua;
+}
+
+#he{
+    color: rgb(22, 55, 241);
+    position: relative;
+    top: 10px;
+    font-size: 40px;
+    animation-name: Glow;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+
+.im{
+    color: rgb(22, 55, 241);
+    font-size: 50px;
+    position: relative;
+    top: 70px;
+    left:15px;
+    animation-name: Glow;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;     
+}
+@keyframes Glow{
+    50%{text-shadow: 0px 0px 20px rgba(0, 204, 255, 0.751)}
+}
+
+#im1{
+    width: 300 px;
+    height: 300px;
+    margin-left: 575px;
+}
+
+nav{
+    animation-name: Upside1;
+    animation-duration:2s ;
+}
+@keyframes Upside1{
+    from{transform:translateY(-200px)}
+    5%{opacity: 0}
+}
+
+.navbar ul{
+    list-style: none;
+    background-image: linear-gradient(140deg, rgba(11, 35, 110, 0.563), rgba(8, 3, 26, 0.355));
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 5px;
+    
+}
+#home{
+    background-image: linear-gradient( rgb(52, 80, 203), rgb(15, 6, 85));
+    border-radius: 5px;
+
+}
+.navbar a{
+    text-decoration: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    display: block;
+    color: aqua;}
+.navbar a:hover{        
+    font-size: 17px;     
+ 
+    color: rgb(14, 135, 196); 
+    text-shadow:0px 0px 15px rgb(0, 255, 255) ;
+    background-color: rgb(14, 14, 65);
+    border-radius: 5px;
+  
+}
+.gradient{
+    background-image: linear-gradient(rgb(0, 213, 255), rgb(15, 100, 212));
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0px 0px 20px rgb(0, 213, 255);
+}
+.navbar a:active{
+    font-size: 15px;
+}
+.navbar li{
+    float: left;
+}
+
+
+#meny{
+    height: 35px;
+    float: right;
+}
+
+.menu img{
+    cursor: pointer;
+}
+.menu .setting{
+    background-image: linear-gradient(140deg, rgba(32, 10, 132, 0.63), rgba(17, 7, 52, 0.422));
+    position: absolute;
+    display: none;
+    float: right;
+    margin-top: 25px;
+    margin-left: 1390px;
+    min-height: 30px;
+    min-width: 40px;
+    padding: 10px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: aqua;
+    display: block;
+    font-size: large;
+
+     
+}
+
+.menu:hover .setting{
+    display: block;
+
+}
+.menu a:hover{
+    background-color: rgb(67, 67, 231);
+}
+
+#vid3,
+#vid5{
+    height: 250px;
+    margin-left: 20px;
+    transition: 0.5s;
+    
+}
+#gameplay{
+    margin: 0px;
+}
+#par4,
+#dev3{
+    font-size: small;
+    position: relative;
+    top: 150px;
+    max-width: 70%;
+    left: 200px;
+    display: none;
+}
+.gameplay1,
+.gameplay2{
+    display: inline-block;
+    margin: 0px;
+}
+.gameplay1 #vid3:hover,
+.gameplay2 #vid5:hover{
+    transform: scale(1.1,1.1) translateX(20px) translateY(-50px);
+
+    margin-top: 0px;
+    transition: 0.5s;
+    margin: 0px;
+    border: 5px solid rgb(0, 110, 255) ;
+    box-shadow: 0px 0px 20px rgb(2, 114, 205);
+}
+.gameplay1:hover #par4{
+    display: block;
+    margin: 0px;
+    margin-top: 0px;
+    transform: translateX(110px) translateY(-50px);
+    font-size: 15px;
+    transition: 0.5s;
+    animation-name: LeftSide1;
+    animation-duration: 1s;
+}
+@keyframes LeftSide1{
+    from{transform: translateX(-150px);}
+    0%{opacity: 0;}
+  
+}
+.gameplay1:hover #dev3{
+    display: block;
+    margin-top: 0px;
+    margin: 0px;
+    transform: translateX(110px) translateY(-50px) ;
+    font-size: 20px;
+    transition: 0.5s;
+    animation-name: LeftSide1;
+    animation-duration: 1s;
+}
+
+.gameplay2:hover #par5,
+.gameplay2:hover #dev5{
+    display: block;
+    margin-top: 0px;
+    margin: 0px;
+    transform: translateX(110px) translateY(-50px);
+    transition: 0.5s;
+    animation-name: LeftSide1;
+    animation-duration: 1s;
+}
+.gameplay2:hover #par5{
+    font-size: 15px;
+}
+.gameplay2:hover #dev5{
+    font-size: 20px;
+}
+#par5,
+#dev5{
+    font-size: small;
+    position: relative;
+    top: 150px;
+    max-width: 70%;
+    left: 200px;
+    display: none;
+}

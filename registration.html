@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>registration</title>
+    </head>
+    <body>
+        <h1 align = "center">REGISTRATION</h1>
+        <br>
+        <br>
+        <br>
+        <form align = "center" action="index.php" method="post" >
+            <label for = "username">username:</label>
+            <input type = "username" id = "username" placeholder="For example:Vashiro" minlength="3" maxlength="25" required >
+            <p>please input username with min len 3</p>
+            <label for="password">password</label>
+            <input type="password" id = "password" placeholder="For example:123456" minlength="6" maxlength="15" required>
+            <br>
+            <br>
+            <label for = "email">email</label>
+         
+            <input type="email" id = "email" placeholder="dmc@mail.ru" required >
+            <br>
+            <br>
+            <label for = "sex">sex</label>:
+            <br>
+            <label for = "Male">Male</label>
+            <input type = "radio" id = "Male" name="sex" value="Male">
+            <br>
+            <label for = "Female">Female</label>
+            <input type = "radio" id = "Female" name="sex" value="Female">
+            <br>
+            <label for = "Other">Other</label>
+            <input type = "radio" id = "Other" name="sex" value="Other">
+            <br>
+            <br>
+            <input type="submit">
+            <br>
+            <input type="reset">
+        </form>
+    </body>
+</html>
